@@ -1,3 +1,7 @@
+<html>
+<h1 align="center">按键精灵使用指南</h1>
+</html>
+
 ## 一.基本操作
 
 ### 1.界面
@@ -364,17 +368,11 @@ End Function
 
 ## 五.应用
 
-> ```应用1：``` **网站测试**[^footnote]
+> ```应用1：``` **网站测试**
 
 
 
-```
-sequenceDiagram
-进入下一所学校->>列表循环:遍历评选列表
-列表循环->>评分操作: 点击进入
-评分操作->>列表循环: 进入下一个评选项
-评分操作->>进入下一所学校: 完成一次脚本循环
-```
+![时序图](https://imgchr.com/i/kDj3Ke)
 
 
 
@@ -389,7 +387,7 @@ sequenceDiagram
 
 >脚本属性界面
 
-![属性界面](https://s2.ax1x.com/2019/02/14/kBrCo6.jpg)
+![属性界面](https://s2.ax1x.com/2019/02/15/kDj3Ke.jpg)
 
 
 
@@ -411,21 +409,7 @@ sequenceDiagram
 
 ----------------------
 
-> ```应用2：``` **xp扫雷**[^footnote1]
-```
-graph LR
-更新数据-->遍历
-遍历-->策略1
-遍历-->...
-遍历-->策略N
-策略1-->标记
-... --> 标记
-策略N --> 标记
-标记-->点击
-点击-->更新数据
-遍历-->无符合项
-无符合项-->停止
-```
+> ```应用2：``` **xp扫雷**
 
-[^footnote]: [时序图](https://www.baidu.com/s?ie=UTF-8&wd=%E6%97%B6%E5%BA%8F%E5%9B%BE)：一般用不上。
-[^footnote1]: [状态机](https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=1&tn=baidu&wd=%E7%8A%B6%E6%80%81%E6%9C%BA&oq=%25E6%2597%25B6%25E5%25BA%258F%25E5%259B%25BE&rsv_pq=a187cc8f0002c05e&rsv_t=6c71GbBBpq4%2BCVfRZl8O0%2F9eiQxfvW831NmK9IzjuKHiYpYW2ltp1%2Flq6jI&rqlang=cn&rsv_enter=1&rsv_sug3=11&rsv_sug1=9&rsv_sug7=100&bs=%E6%97%B6%E5%BA%8F%E5%9B%BE)：也没啥用，跟流程图似的。
+![状态图](https://s2.ax1x.com/2019/02/15/kDjlvD.jpg)
+
