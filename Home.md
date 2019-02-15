@@ -372,7 +372,7 @@ End Function
 
 
 
-![时序图](https://imgchr.com/i/kDj3Ke)
+![时序图](https://s2.ax1x.com/2019/02/15/kDj3Ke.jpg)
 
 
 
@@ -387,7 +387,7 @@ End Function
 
 >脚本属性界面
 
-![属性界面](https://s2.ax1x.com/2019/02/15/kDj3Ke.jpg)
+![属性界面](https://s2.ax1x.com/2019/02/14/kBrCo6.jpg)
 
 
 
