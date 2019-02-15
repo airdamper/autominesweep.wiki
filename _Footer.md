@@ -1,1 +1,1 @@
-[Installation](https://github.com/airdamper/autominesweep/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/airdamper/autominesweep/wiki/Cheat-Sheet) - [FAQ](https://github.com/airdamper/autominesweep/wiki/FAQ) - [API Reference](https://github.com/airdamper/autominesweep/)
+_by airdamper 2019-2-15_
